@@ -1,0 +1,30 @@
+{%- comment -%}
+Keep dates and tag links in TeXt's article metadata row without a visible author byline.
+Author attribution remains in structured metadata and feeds.
+{%- endcomment -%}
+{%- assign report = include.article -%}
+{%- if include.html != false -%}
+  <div class="article__info clearfix">
+    {%- if report.tags.size > 0 -%}
+      <ul class="left-col menu">
+        {%- for tag in report.tags -%}
+          {%- assign tag_id = tag | slugify -%}
+          {%- assign tag_url = '/tags/#' | append: tag_id -%}
+          <li><a class="button button--secondary button--pill button--sm" href="{{ tag_url | relative_url }}">{{ tag | escape }}</a></li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+    {%- if report.date and report.show_date != false -%}
+      <ul class="right-col menu"><li>
+        <time datetime="{{ report.date | date_to_xmlschema }}">{{ report.date | date: '%Y-%m-%d' }}</time>
+      </li></ul>
+    {%- endif -%}
+  </div>
+{%- endif -%}
+{%- if include.semantic != false -%}
+  {%- assign report_author = site.data.authors[report.author] | default: site.author -%}
+  <meta itemprop="author" content="{{ report_author.name | escape }}">
+  {%- if report.date -%}
+    <meta itemprop="datePublished" content="{{ report.date | date_to_xmlschema }}">
+  {%- endif -%}
+{%- endif -%}
