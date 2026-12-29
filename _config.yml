@@ -71,6 +71,11 @@ defaults:
       show_author_profile: false
       show_date: false
   - scope:
+      path: "_pages"
+      type: pages
+    values:
+      show_title: false
+  - scope:
       path: ""
       type: posts
     values:
