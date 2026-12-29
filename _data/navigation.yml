@@ -1,7 +1,9 @@
-links:
-- title: 报告
-  url: /
-- title: 搜索
-  url: /search
-- title: 关于
-  url: /about
+main:
+  - title: 报告
+    url: /
+  - title: 标签
+    url: /tags/
+  - title: 搜索
+    url: /search
+  - title: 关于
+    url: /about
