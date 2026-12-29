@@ -3,7 +3,7 @@
 Industry analysis reports published at https://alphaseek.org.
 
 The site uses [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes),
-pinned to version 4.28.1 through Jekyll's `remote_theme` setting. The `dirt` skin is
+pinned to version 4.28.1 through Jekyll's `remote_theme` setting. The `air` skin is
 selected in `_config.yml`.
 
 ## GitHub Pages
