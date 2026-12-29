@@ -1,5 +1,5 @@
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-minimal_mistakes_skin: "dirt"
+minimal_mistakes_skin: "air"
 
 locale: "en-US"
 # Keep dated report URLs stable across local and GitHub Pages builds.
@@ -81,7 +81,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       read_time: true
       related: true
       toc: true
