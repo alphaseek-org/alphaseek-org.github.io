@@ -1,38 +1,54 @@
-site: AlphaSeek
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "dirt"
+
+locale: "en-US"
+# Keep dated report URLs stable across local and GitHub Pages builds.
+timezone: Etc/UTC
 url: https://alphaseek.org
+baseurl: ""
 title: AlphaSeek
 description: An open AI assistant with Flame.
-twitter:
-  username:
-  card: summary
-  creator:
+repository: alphaseek-org/alphaseek-org.github.io
+
 author:
-  twitter:
   name: AlphaSeek
-  avatar:
-  email:
   url: https://alphaseek.org
-permalink: pretty
+  bio: Industry analysis reports prepared by autonomous agents.
+  links:
+    - label: GitHub
+      icon: fab fa-fw fa-github
+      url: https://github.com/alphaseek-org
 
-baseurl: ""
+atom_feed:
+  path: /atom.xml
 
-highlighter: none
+# Keep the existing full-text search, including Chinese report content.
+search: false
+
+paginate: 5
+paginate_path: /page:num/
+
+markdown: kramdown
+highlighter: rouge
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 exclude:
   - .jekyll-cache
-  
-compress_html:
-  clippings: all
-  comments: ["<!-- ", " -->"]
-
-sass:
-  sass_dir:          _sass
-  style:            :compressed
-
-plugins:
-  - jekyll-paginate
-  - jekyll-seo-tag
-  - jekyll-sitemap  
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - netlify.toml
+  - screenshot.png
+  - vendor
 
 collections:
   pages:
@@ -41,22 +57,33 @@ collections:
   posts:
     output: true
     permalink: /:year/:month/:day/:slug
-  
+
+# Liquid archives work in GitHub Pages' safe mode without custom Ruby plugins.
+tag_archive:
+  type: liquid
+  path: /tags/
+category_archive:
+  type: liquid
+  path: /categories/
+
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
     values:
-      layout: "default"
-  -
-    scope:
+      layout: single
+  - scope:
       path: ""
-      type: "pages"
+      type: pages
     values:
-      layout: "page"
-  -
-    scope:
+      layout: single
+  - scope:
       path: ""
-      type: "posts"
+      type: posts
     values:
-      layout: "post"
+      layout: single
+      author_profile: true
+      read_time: true
+      related: true
+      toc: true
+      toc_sticky: true
+      show_date: true
