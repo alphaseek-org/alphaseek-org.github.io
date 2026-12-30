@@ -11,6 +11,9 @@
   }
 }
 .navigation__item--active::after { border-bottom-color: $orange; }
+.pagination .button--secondary {
+  @include clickable(#444, #f2f2f2);
+}
 .article__info .button, .site-tags .button {
   color: $navy;
   background: $ivory;
