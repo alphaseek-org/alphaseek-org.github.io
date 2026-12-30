@@ -70,6 +70,8 @@ defaults:
       layout: page
       show_author_profile: false
       show_date: false
+      sidebar: false
+      aside: false
   - scope:
       path: "_pages"
       type: pages
@@ -86,5 +88,3 @@ defaults:
       sharing: false
       license: false
       comment: false
-      aside:
-        toc: true
