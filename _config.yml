@@ -1,5 +1,5 @@
 remote_theme: "kitian616/jekyll-TeXt-theme@v2.2.6"
-text_skin: default
+text_skin: compass
 highlight_theme: default
 
 lang: en
