@@ -44,7 +44,7 @@ JEKYLL_ENV=production bundle exec jekyll build --safe --strict_front_matter
 ```
 
 Reports live in `_posts/`, pages in `_pages/`, and the top navigation in
-`_data/navigation.yml`. The homepage shows five reports per page. Search keeps
+`_data/navigation.yml`. The homepage shows ten reports per page. Search keeps
 its existing full-text implementation for the site's English and Chinese content.
 Page sidebars, including the report table of contents, are disabled so reports
 and navigation pages share the same responsive 1200px maximum layout width.

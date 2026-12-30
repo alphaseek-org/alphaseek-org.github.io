@@ -29,7 +29,7 @@ search:
   provider: false
 
 sources: unpkg
-paginate: 5
+paginate: 10
 paginate_path: /page:num/
 toc:
   selectors: "h2,h3,h4"
