@@ -4,11 +4,8 @@
 .header__brand > a {
   font: bold 1.625rem Arial, sans-serif;
   letter-spacing: -.06rem;
-  @supports (background-clip: text) {
-    background: linear-gradient(90deg, $navy 52%, $orange 52%);
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
+  color: $navy;
+  > span { color: $orange; }
 }
 .navigation__item--active::after { border-bottom-color: $orange; }
 .pagination .button--secondary {
@@ -28,6 +25,3 @@
   border-radius: .5rem;
 }
 :focus-visible { outline: 3px solid $orange; outline-offset: 2px; }
-@media (forced-colors: active) {
-  .header__brand > a { -webkit-text-fill-color: currentColor; }
-}
